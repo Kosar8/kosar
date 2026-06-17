@@ -1,0 +1,6 @@
+{
+  "name": "Kosar",
+  "description": "کۆسار - Kurdistan Travel Companion & Traffic HUD GPS Dashboard",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

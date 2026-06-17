@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Outfit:wght@400;500;700;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Space Grotesk", sans-serif;
+  --font-display: "Outfit", sans-serif;
+}
+
+/* Custom continuous rotations */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 16s linear infinite;
+}
+
+/* Audio waves scale frequencies */
+@keyframes audio-bar {
+  0%, 100% {
+    height: 6px;
+  }
+  50% {
+    height: 28px;
+  }
+}
+
+.animate-audio-bar {
+  animation: audio-bar 1.2s ease-in-out infinite;
+}
+
+/* 3D Road Highway sliding stripe movement */
+@keyframes road-stripe {
+  from {
+    transform: translateY(-100%);
+    opacity: 0.1;
+  }
+  to {
+    transform: translateY(100%);
+    opacity: 1;
+  }
+}
+
+.animate-road-stripe {
+  animation: road-stripe 0.9s linear infinite;
+}
+
+/* Layout fade-ins */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.4s ease-out forwards;
+}
+
+/* Layout slide-ups for sheets */
+@keyframes slide-up {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes scale-up {
+  from {
+    transform: scale(0.92);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-scale-up {
+  animation: scale-up 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom Polygon Clip Paths for road, mountains and stops */
+.clip-mountain {
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+.clip-octagon {
+  clip-path: polygon(30% 0%, 70% 0%, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0% 70%, 0% 30%);
+}
+
+.clip-nav-arrow {
+  clip-path: polygon(50% 0%, 100% 100%, 50% 75%, 0% 100%);
+}
+
+/* 3D Perspective warp structures */
+.perspective-container {
+  overflow: visible !important;
+}
+
+.road-3d {
+  transform: rotateX(50deg);
+  transform-origin: bottom center;
+}
+
+/* Custom styled scrollbars */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 4px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(234, 179, 8, 0.2);
+  border-radius: 999px;
+}
+
+/* Leaflet map popup overrides for high status and safe UI integration */
+.leaflet-popup-content-wrapper {
+  background: #020617 !important;
+  color: #f8fafc !important;
+  border: 1px solid rgba(234, 179, 8, 0.2) !important;
+  border-radius: 1rem !important;
+  padding: 0.25rem !important;
+}
+
+.leaflet-popup-tip {
+  background: #020617 !important;
+  border: 1px solid rgba(234, 179, 8, 0.2) !important;
+}
+
+/* Base custom interactive overrides */
+input[type="range"]::-webkit-slider-thumb {
+  background: #eab308;
+  border: 2px solid #000;
+  box-shadow: 0 0 10px rgba(234, 179, 8, 0.4);
+}
